@@ -1,5 +1,6 @@
 // let userPhone = prompt("Enter your mobile")
 
+
 // for(let i = 0;i <= userPhone ; i++){
 //     console.log();
 //     // break;
@@ -45,6 +46,26 @@
 //     break;
 // }
 
+// Q6
+
+// let firstName = "Muhammad";
+// let lastName = "Arman";
+
+// let fullName = firstName.concat(" ", lastName);
+// console.log(fullName)
+
+
+//  Q7
+//  let city = "Hyderabad"
+//  console.log(city.replace("Hyder","Islam"))
+
+
+
+// Q8 
+
+// let message = "Ali and Sami are the best friends and they play cricket and fotball together."
+// let newMessage = message.replace(/and/g, "&")
+// console.log("New Message:", newMessage)
 
 // Question 9
 
@@ -56,3 +77,108 @@
 // console.log("Value: ",num);
 // console.log("Type: ",typeof(num));
 
+// let a= 5;
+
+// a++;
+// console.log(a,++a,a++);
+
+
+// Question no 10
+
+
+// let uperr = "peaunts";
+// console.log(uperr);
+// let up = uperr.toUpperCase()
+// console.log("Upper case",up);
+
+// Question no 11
+
+
+
+// let value = prompt("Enter a name");;
+// console.log("User case "  , value);
+// let ret = value.split(" ")
+// for (let i= 0; i< ret.length;i++){
+//     let returnCase = ret[i][0].toUpperCase()
+//     let removeValue = ret[i].slice(1)
+//     let concat = " "+ returnCase + removeValue
+//     console.log("Title case",concat);
+//     // console.log(ret[i].toUpperCase().slice());
+// }
+// console.log(concat);
+
+
+// Question no 12
+
+// let stringNum = 35.36;
+
+// console.log(stringNum);
+
+// let str = stringNum.toString();
+// let removeDot = str.replace(".","")
+// console.log(removeDot);
+
+// Question no 13
+
+
+// let userName = prompt("Enter your username")
+// for (let i = 0; i<userName.length;i++){
+//     if(userName[i] === "@" ||userName[i] == "." || userName[i] ==="," || userName[i] === "!"){
+//         console.log("Please enter a valid user name");
+//     }else{
+//         console.log("correct name");
+//         break 
+//     }
+// }
+
+
+// Question no 14
+
+// let userItems = prompt("Enter your bakery items")
+
+// let bakeryArr = ["cookie","cake","apple pie","chips","patties"]
+
+// for (let i = 0 ; i< bakeryArr.length ; i++){
+//     if (bakeryArr[i]== userItems){
+//         console.log(bakeryArr[i],"is available at index",i,"in our bakery");
+//     }
+//     else{
+//         console.log("We are sorry",userItems,"is not available in our bakery");
+//     }
+//     // console.log(bakeryArr[i]);
+// }
+
+
+// Question no 15
+
+
+
+
+// Question no 16
+
+
+// let university = "University of Karachi"
+
+// let ans = university.split('')
+// for (let i = 0; i< university.length; i++){
+//     console.log(university[i]);
+// }
+// console.log(ans);
+
+// Quesion no 17
+
+
+// let pak = "Pakistan";
+
+// let indexValue = pak.lastIndexOf("n");
+
+// console.log(indexValue);
+
+
+// Question no 18
+
+// let str= "The quick brown fox jumps over the lazy dog"
+// let lowerCase = str.toLocaleLowerCase()
+// let count = lowerCase.match(/the/g).length
+// console.log("Text:", str)
+// console.log("There are", count, "occurrences of the word 'the'")
