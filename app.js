@@ -1,11 +1,10 @@
-// let userPhone = prompt("Enter your mobile")
+// Question no 1
 
-
-// for(let i = 0;i <= userPhone ; i++){
-//     console.log();
-//     // break;
-// }
-
+// let firstName = prompt("Enter your first name")
+// let lastName = prompt("Enter your last name")
+// let concat = firstName + " " + lastName
+// console.log(concat);
+// alert("Assalam o alokium")
 
 // Question 2
 
@@ -57,7 +56,7 @@
 
 //  Q7
 //  let city = "Hyderabad"
-//  console.log(city.replace("Hyder","Islam"))
+//  console.log(city.replace("Hyder","islam"))
 
 
 
@@ -74,13 +73,10 @@
 // console.log("Type: ",typeof(str));
 
 // let num = 472;
-// console.log("Value: ",num);
+// console.log("Value: ", Number(num));
 // console.log("Type: ",typeof(num));
 
-// let a= 5;
 
-// a++;
-// console.log(a,++a,a++);
 
 
 // Question no 10
